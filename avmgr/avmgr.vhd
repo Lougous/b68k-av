@@ -269,7 +269,7 @@ begin  -- architecture rtl
             elsif opl2_cs_n = '0' then
               if B_WEn = '0' then
                 -- minimum write pulse 100 ns, ACK => CE is at least 50ns
-                fsm      <= S_WS1;
+                fsm      <= S_WS2;
               else
                 -- minimum read pulse 200 ns
                 fsm      <= S_WS4;
