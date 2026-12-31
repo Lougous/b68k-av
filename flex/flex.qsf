@@ -147,3 +147,6 @@ set_global_assignment -name EDA_MAINTAIN_DESIGN_HIERARCHY ON -section_id eda_sim
 set_global_assignment -name EDA_TIME_SCALE "1 ps" -section_id eda_simulation
 set_global_assignment -name EDA_FLATTEN_BUSES OFF -section_id eda_simulation
 set_instance_assignment -name MULTICYCLE 2 -from "gpu:gpu_i|scratch:scratch_i|lpm_ram_dq:lpm_ram_dq_component|altram:sram|q*" -to "mux5:mux5_i|Q[*]"
+set_instance_assignment -name SLOW_SLEW_RATE ON -to BLANK
+set_instance_assignment -name SLOW_SLEW_RATE ON -to PCLK
+set_instance_assignment -name SLOW_SLEW_RATE ON -to PDAT
